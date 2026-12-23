@@ -49,6 +49,8 @@ linktree/
 │   │   │   └── page.tsx       # Cahier des plugins Claude Code (/claude-marketplace)
 │   │   ├── contact/
 │   │   │   └── page.tsx       # Page de contact dédiée (/contact)
+│   │   ├── presentation/
+│   │   │   └── page.tsx       # Film « Faire connaissance » (/presentation), lien direct, noindex
 │   │   ├── showreel/
 │   │   │   └── page.tsx       # Showreel « Sans détour » (/showreel)
 │   │   ├── globals.css        # Jetons du monde « page Portrait » (Tailwind v4)

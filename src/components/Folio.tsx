@@ -12,7 +12,8 @@ const SECTIONS: { id: Section; label: string; href: string }[] = [
 ];
 
 // Folio de journal : date de l'édition à gauche, sommaire des quatre pages à droite, double filet dessous.
-export function Folio({ current }: { current: Section }) {
+// Sans `current`, la page n'est pas au sommaire (page à lien direct).
+export function Folio({ current }: { current?: Section }) {
   return (
     <header className="relative mx-auto w-full max-w-[88rem] px-4 pt-3 sm:px-8 lg:px-10">
       <div className="type-folio flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1.5 pb-2">

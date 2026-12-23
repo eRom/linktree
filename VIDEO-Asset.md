@@ -55,3 +55,12 @@ La première version de cette note, rédigée sans regarder la vidéo, annonçai
 2. Régénérer les affiches : `ffmpeg -ss 31 -i <url> -frames:v 1 -q:v 4 public/showreel-poster-16-9.jpg` (idem en portrait).
 3. Reporter les URLs et poids dans `public/llms.txt`, `public/llms-full.txt`, `public/.well-known/ai-catalog.json` et `public/sitemap.xml`.
 4. Pousser, puis `bun run indexnow`.
+
+## L'autre film : `/presentation`
+
+Page à lien direct pour les recruteurs : `noindex`, absente du sommaire, du sitemap, de `llms.txt` et d'IndexNow. C'est voulu, ne pas l'y ajouter sans l'accord de Romain.
+
+- Textes et chapitres : `src/data/presentation.ts`. Sous-titres : `public/presentation.vtt`. Les deux disent la même chose que le film.
+- Un seul cadrage, 16:9, sur tous les écrans. Affiche : `public/presentation-poster.jpg`, affichée en niveaux de gris.
+- La mention « Image et voix créées par IA » reste visible à côté du film.
+- Nouveau montage : nouveau nom de fichier (`presentation-v2.mp4`), puis revoir les chapitres, le texte et les sous-titres.
